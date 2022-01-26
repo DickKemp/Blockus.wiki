@@ -4,11 +4,11 @@ Project Name
 =============
 - [[Home]]
 
-- [[Requirements
+- [[Requirements]]
 
-- [[Architecture
+- [[Architecture]]
 
-- [[Testing
+- [[Testing]]
 
-- [[Status
+- [[Status]]
 
